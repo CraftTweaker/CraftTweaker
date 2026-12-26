@@ -96,6 +96,7 @@ public class CrafttweakerImplementationAPI {
      */
     public static void onServerStop() {
         CraftTweakerAPI.server = null;
+        logger.clearPlayers();
     }
     
     /**
