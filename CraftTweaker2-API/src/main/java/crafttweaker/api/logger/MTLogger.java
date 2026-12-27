@@ -30,7 +30,11 @@ public class MTLogger implements ILogger {
     }
     
     public void removePlayer(IPlayer player) {
-        players.remove(player);
+        players.removeIf(it -> it.getUUID().equals(player.getUUID()));
+    }
+
+    public void clearPlayers() {
+        players.clear();
     }
     
     public void clear() {
