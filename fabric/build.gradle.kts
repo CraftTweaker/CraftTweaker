@@ -76,6 +76,8 @@ tasks.create<TaskPublishCurseForge>("publishCurseForge") {
     mainFile.changelog = GMUtils.smallChangelog(project, Properties.GIT_REPO)
     mainFile.releaseType = CFG_Constants.RELEASE_TYPE_RELEASE
     mainFile.addGameVersion(Versions.MINECRAFT)
+    mainFile.addEnvironment("Client")
+    mainFile.addEnvironment("Server")
     mainFile.addJavaVersion("Java ${Versions.MOD_JAVA}")
     mainFile.addRequirement("faux-custom-entity-data")
     mainFile.addRequirement("fabric-api")
